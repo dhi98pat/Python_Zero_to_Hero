@@ -1,0 +1,38 @@
+{
+  "host": "Dheeraj",
+  "timestamp": "2026-12-13T12:26:50",
+  "dry_run": true,
+  "overall": "DEGRADED",
+  "issues": 3,
+  "checks": {
+    "disk": {
+      "path": "/",
+      "used_percent": 30.8,
+      "free_gb": 95.61,
+      "status": "OK"
+    },
+    "memory": null,
+    "ports": {
+      "ssh": {
+        "port": 22,
+        "open": false
+      },
+      "http": {
+        "port": 80,
+        "open": false
+      },
+      "https": {
+        "port": 443,
+        "open": false
+      }
+    },
+    "services": {
+      "skipped": "systemctl not available"
+    },
+    "log_cleanup": {
+      "deleted": 0,
+      "freed_mb": 0.0,
+      "note": "directory not found"
+    }
+  }
+}
